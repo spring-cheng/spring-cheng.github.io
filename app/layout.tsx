@@ -11,7 +11,7 @@ const display = PT_Serif({
 const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Spring Cheng",
+  title: "Spring Cheng's Portfolio",
   description:
     "Spring Cheng is a software engineer building web, mobile, and desktop applications.",
 };
