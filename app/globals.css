@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* BACKGROUND COLOR: change this one hex code to recolor the whole site */
+  --bg: #031525;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; background: var(--bg); }
+  body { @apply bg-ground font-body text-ink antialiased; line-height: 1.7; }
+  a { @apply underline decoration-accent/40 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-accent; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
