@@ -27,12 +27,12 @@ export default function Home() {
         <Halftone />
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_25%,var(--bg)_90%)]" />
 
-        <header className="absolute inset-x-0 top-0 z-20 flex items-center justify-end px-6 py-5">
-          <nav aria-label="Main" className="flex items-center gap-2 rounded-full border border-white/15 bg-[color-mix(in_srgb,var(--bg)_55%,transparent)] p-1 backdrop-blur">
+        <header className="absolute inset-x-0 top-0 z-20 flex items-center justify-end px-4 py-4 sm:px-6 sm:py-5">
+          <nav aria-label="Main" className="flex max-w-full items-center gap-0.5 rounded-full border border-white/15 bg-[color-mix(in_srgb,var(--bg)_55%,transparent)] p-1 backdrop-blur sm:gap-2">
             {nav.map(([label, href]) => (
-              <a key={href} href={href} className="rounded-full px-4 py-1.5 text-sm no-underline hover:bg-white/10 hover:text-ink">{label}</a>
+              <a key={href} href={href} className="rounded-full px-2.5 py-1.5 text-sm no-underline hover:bg-white/10 hover:text-ink sm:px-4">{label}</a>
             ))}
-            <a href={profile.resume} className={pill}>Resume</a>
+            <a href={profile.resume} className={`${pill} !px-2.5 sm:!px-4`}>Resume</a>
           </nav>
         </header>
 
